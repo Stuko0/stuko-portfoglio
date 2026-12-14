@@ -1,6 +1,7 @@
 ---
 import '../styles/fonts.css';
 import '../styles/global.css';
+import Analytics from '../components/Analytics.astro';
 import RightNav from '../components/islands/RightNav';
 import ScrollReveal from '../components/islands/ScrollReveal';
 import { navLinks, faqs } from '../data/content';
@@ -105,6 +106,8 @@ const ldGraph = {
     <meta name="twitter:image:alt" content="Alexander Villanueva Porcel — AI Systems Engineer portfolio" />
 
     <title>{title}</title>
+
+    <Analytics />
 
     <!-- JSON-LD: Person + WebSite + FAQPage -->
     <script type="application/ld+json" set:html={JSON.stringify(ldGraph)} />

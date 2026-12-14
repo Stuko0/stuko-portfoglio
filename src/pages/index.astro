@@ -1,5 +1,6 @@
 ---
 import '../styles/fonts.css';
+import Analytics from '../components/Analytics.astro';
 
 // Root interstitial: crawlable, branded, canonical to the default locale.
 // Non-JS crawlers get real content + links to every locale (pitfall: a bare
@@ -16,8 +17,9 @@ const description =
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
-    <!-- This page is a redirect stub: noindex, follow (destinations are indexed) -->
-    <meta name="robots" content="noindex, follow" />
+    <!-- Crawlable country/index page. Canonical points to the default locale;
+         noindex here used to hide the domain root from Search Console. -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang="en" href="https://stuko.dev/en/" />
     <link rel="alternate" hreflang="es" href="https://stuko.dev/es/" />
@@ -30,6 +32,7 @@ const description =
     <meta property="og:image" content="https://stuko.dev/images/og-preview.png" />
     <meta http-equiv="refresh" content="0;url=/en/" />
     <title>{title}</title>
+    <Analytics />
     <style>
       :root {
         color-scheme: light;
