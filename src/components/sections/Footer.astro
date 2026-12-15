@@ -1,16 +1,17 @@
 ---
-import { site, socials } from '../../data/content';
+import { site, socials, uiStrings } from '../../data/content';
 const s = site();
 const sl = socials();
+const u = uiStrings();
 
-const items = Array.from({ length: 6 }, () => 'Book A Call');
+const items = Array.from({ length: 6 }, () => u.bookACall);
 ---
 
 <footer class="tf-footer style-1">
   <div class="footer-glow" aria-hidden="true"></div>
   <div class="tf-container">
     <div class="content-col">
-      <a href="#contact" class="cta" aria-label="Book a call — navigate to contact section" style="text-decoration: none;">
+      <a href={`/${u.locale}/#contact`} class="cta" aria-label={u.bookCallAria} style="text-decoration: none;">
         <div class="footer-marquee">
           <div class="track">
             {items.map((text) => (

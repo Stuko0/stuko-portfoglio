@@ -1,12 +1,13 @@
 ---
-import { awards } from '../../data/content';
+import { awards, uiStrings } from '../../data/content';
 const aw = awards();
+const u = uiStrings();
 ---
 
 <section class="section section-awards" id="awards">
   <div class="tf-container">
     <div class="content-col">
-      <h2 class="visually-hidden">Awards &amp; Certifications</h2>
+      <h2 class="visually-hidden">{u.awardsHeading}</h2>
       <div class="awards-list">
         {aw.map((award: any) => (
           <div class="award-item reveal">

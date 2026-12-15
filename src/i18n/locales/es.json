@@ -8,9 +8,9 @@
     "location": "Cochabamba, BO",
     "email": "contact@stuko.dev",
     "phone": "+591 6760 2979",
-    "tagline": "Building Systems That Think\nFast at Scale",
-    "intro": "AI Systems Engineer con ~4 años construyendo backends distribuidos,\ninferencia GPU y pipelines de datos de alto rendimiento.",
-    "role": "AI Systems Engineer | Sistemas Distribuidos | Inferencia GPU | Kubernetes"
+    "tagline": "Sistemas que piensan rápido\ny escalan",
+    "intro": "Ingeniero de sistemas IA con ~4 años construyendo backends distribuidos,\ninferencia GPU y pipelines de datos de alto rendimiento.",
+    "role": "Ingeniero de Sistemas IA | Sistemas Distribuidos | Inferencia GPU | Kubernetes"
   },
   "nav": {
     "home": "Inicio",
@@ -25,14 +25,27 @@
     "contact": "Contacto"
   },
   "hero": {
-    "subtitle": "AI Systems Engineer",
-    "titleLine1": "Building Systems That Think",
-    "titleLine2": "Fast at Scale",
-    "tags": ["Sistemas Distribuidos", "Inferencia GPU", "Agentes IA", "Kubernetes"]
+    "subtitle": "Ingeniero de Sistemas IA",
+    "titleLine1": "Sistemas que piensan rápido",
+    "titleLine2": "y escalan",
+    "tags": [
+      "Sistemas Distribuidos",
+      "Inferencia GPU",
+      "Agentes IA",
+      "Kubernetes"
+    ]
   },
   "stats": [
-    { "label": "Años Construyendo Sistemas", "value": 4, "suffix": "+" },
-    { "label": "Deployments en Producción", "value": 50, "suffix": "+" }
+    {
+      "label": "Años Construyendo Sistemas",
+      "value": 4,
+      "suffix": "+"
+    },
+    {
+      "label": "Deployments en Producción",
+      "value": 50,
+      "suffix": "+"
+    }
   ],
   "experiences": {
     "heading": "Experiencia",
@@ -59,12 +72,14 @@
     "heading": "Trabajos Seleccionados",
     "items": [
       {
-        "title": "Lydia Agent",
+        "title": "Alice Agent",
         "category": "Agente IA · CLI Open Source",
         "date": "2025 – Presente",
         "href": "https://alice-agent.stuko.dev",
         "gradient": "linear-gradient(150deg, #FBF7EC 0%, #F2E8D3 55%, #E9DCC0 100%)",
-        "blurb": "Compañero IA local: memoria persistente, skills, subagentes en sandbox. Corre en tu máquina."
+        "blurb": "Compañero IA local: memoria persistente, skills, subagentes en sandbox. Corre en tu máquina.",
+        "slug": "alice-agent",
+        "metric": "Documentación y repositorio públicos"
       },
       {
         "title": "!Scarlet",
@@ -72,7 +87,9 @@
         "date": "2024 – Presente",
         "href": "#contact",
         "gradient": "linear-gradient(165deg, #FBF7EC 0%, #F6EEDD 50%, #EBDFC6 100%)",
-        "blurb": "Monitoreo de incendios forestales para Bolivia — telemetría satelital, Golang, gRPC, K8s, PostGIS."
+        "blurb": "Monitoreo de incendios forestales para Bolivia — telemetría satelital, Golang, gRPC, K8s, PostGIS.",
+        "slug": "scarlet",
+        "metric": "Pipeline de telemetría orientado a eventos"
       },
       {
         "title": "Arquant GPU Inference",
@@ -80,7 +97,9 @@
         "date": "2025 – Presente",
         "href": "#contact",
         "gradient": "linear-gradient(140deg, #FAF4E6 0%, #F1E6CE 60%, #E7D9BB 100%)",
-        "blurb": "Inferencia GPU en nodos RTX A6000 + StarRocks/ES OLAP para consultas financieras sub-second."
+        "blurb": "Inferencia GPU en nodos RTX A6000 + StarRocks/ES OLAP para consultas financieras sub-second.",
+        "slug": "arquant-gpu",
+        "metric": "Consultas financieras de subsegundo"
       }
     ]
   },
@@ -129,19 +148,49 @@
   "techStack": {
     "heading": "Stack Tecnológico",
     "items": [
-      { "name": "Golang", "desc": "Backends concurrentes y sistemas distribuidos" },
-      { "name": "Python", "desc": "ML, data pipelines y tooling de IA" },
-      { "name": "CUDA", "desc": "Algoritmos paralelos e inferencia GPU" },
-      { "name": "Kubernetes", "desc": "Orquestación, GitOps y ArgoCD" },
-      { "name": "TensorFlow", "desc": "Modelos y despliegue de inferencia" },
-      { "name": "StarRocks", "desc": "OLAP analítico de sub-segundo" },
-      { "name": "PostgreSQL", "desc": "Datos relacionales y PostGIS" },
-      { "name": "Flutter", "desc": "Mobile multiplataforma a escala" }
+      {
+        "name": "Golang",
+        "desc": "Backends concurrentes y sistemas distribuidos"
+      },
+      {
+        "name": "Python",
+        "desc": "ML, data pipelines y tooling de IA"
+      },
+      {
+        "name": "CUDA",
+        "desc": "Algoritmos paralelos e inferencia GPU"
+      },
+      {
+        "name": "Kubernetes",
+        "desc": "Orquestación, GitOps y ArgoCD"
+      },
+      {
+        "name": "TensorFlow",
+        "desc": "Modelos y despliegue de inferencia"
+      },
+      {
+        "name": "StarRocks",
+        "desc": "OLAP analítico de sub-segundo"
+      },
+      {
+        "name": "PostgreSQL",
+        "desc": "Datos relacionales y PostGIS"
+      },
+      {
+        "name": "Flutter",
+        "desc": "Mobile multiplataforma a escala"
+      }
     ]
   },
   "partners": {
     "heading": "Stack",
-    "items": ["ARQUANT", "MANGO", "K8S", "CUDA", "GITHUB"]
+    "items": [
+      "ARQUANT",
+      "MANGO",
+      "K8S",
+      "CUDA",
+      "GITHUB"
+    ]
   },
   "process": {
     "heading": "Proceso",
@@ -169,12 +218,28 @@
     ]
   },
   "awards": {
-    "heading": "Premios",
+    "heading": "Premios y certificaciones",
     "items": [
-      { "number": "01", "title": "Unihackz 2024 — Hackathon", "date": "01/2024" },
-      { "number": "02", "title": "Unihackz 2023 — Hackathon", "date": "01/2023" },
-      { "number": "03", "title": "Cisco — Seguridad en Endpoints", "date": "04/2025" },
-      { "number": "04", "title": "Cisco — Dispositivos de Red y Configuración Inicial", "date": "11/2024" }
+      {
+        "number": "01",
+        "title": "Unihackz 2024 — Hackathon",
+        "date": "01/2024"
+      },
+      {
+        "number": "02",
+        "title": "Unihackz 2023 — Hackathon",
+        "date": "01/2023"
+      },
+      {
+        "number": "03",
+        "title": "Cisco — Seguridad en Endpoints",
+        "date": "04/2025"
+      },
+      {
+        "number": "04",
+        "title": "Cisco — Dispositivos de Red y Configuración Inicial",
+        "date": "11/2024"
+      }
     ]
   },
   "pricing": {
@@ -213,7 +278,7 @@
     ]
   },
   "faqs": {
-    "heading": "Preguntas Frecuentes",
+    "heading": "Preguntas frecuentes",
     "items": [
       {
         "q": "¿Qué tipo de trabajo aceptas?",
@@ -232,7 +297,7 @@
         "a": "Sí. Con sede en Cochabamba, Bolivia — remote-first con comunicación asíncrona y arquitectura escrita clara."
       },
       {
-        "q": "¿Qué es Lydia Agent?",
+        "q": "¿Qué es Alice Agent?",
         "a": "Un CLI de agente IA open-source, local-first. Memoria persistente, skills extensibles, subagentes en sandbox. Pruébalo en alice-agent.stuko.dev."
       }
     ]
@@ -255,17 +320,299 @@
     "button": "Suscribirme",
     "loading": "Suscribiendo...",
     "success": "Revisa tu bandeja, el correo de bienvenida va en camino.",
-    "error": "No pude suscribirte. Escribe a contact@stuko.dev y te agrego."
+    "error": "No pude suscribirte. Escribe a contact@stuko.dev y te agrego.",
+    "notesLink": "Leer las notas"
   },
   "socials": [
-    { "label": "GitHub", "href": "https://github.com/Stuko0" },
-    { "label": "Alice Agent", "href": "https://alice-agent.stuko.dev" },
-    { "label": "Email", "href": "mailto:contact@stuko.dev" },
-    { "label": "Web", "href": "https://stuko.dev" }
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Stuko0"
+    },
+    {
+      "label": "Alice Agent",
+      "href": "https://alice-agent.stuko.dev"
+    },
+    {
+      "label": "Email",
+      "href": "mailto:contact@stuko.dev"
+    },
+    {
+      "label": "Web",
+      "href": "https://stuko.dev"
+    }
   ],
   "education": {
     "degree": "Ingeniería de Sistemas",
     "school": "Universidad Franz Tamayo",
     "period": "02/2022 – 08/2026"
+  },
+  "ui": {
+    "worksTitle": "Trabajos destacados",
+    "worksDeck": "La baraja real: cada proyecto es una carta del reino",
+    "partnersLine": "Sistemas en producción para finanzas, productos móviles y herramientas IA de código abierto",
+    "servicesHeading": "Lo que construyo",
+    "awardsHeading": "Premios y certificaciones",
+    "faqsHeading": "Contratación",
+    "available": "Disponible",
+    "remoteWorldwide": "Remoto en todo el mundo",
+    "contactMe": "Contácteme",
+    "getStarted": "Enviar solicitud",
+    "customQuote": "Solicitar cotización",
+    "otherQuestions": "¿Tiene otra pregunta?",
+    "askDirectly": "Escríbame directamente",
+    "bookACall": "Agendar llamada",
+    "bookCallAria": "Agendar llamada — ir a la sección de contacto",
+    "rootRedirect": "Redirigiendo al sitio en inglés.",
+    "ogImageAlt": "Portafolio de Alexander Villanueva Porcel, ingeniero de sistemas IA",
+    "budgetOptions": [
+      "< $2,000",
+      "$2,000 – $5,000",
+      "$5,000 – $15,000",
+      "$15,000 – $40,000",
+      "> $40,000"
+    ],
+    "contact": {
+      "heading": "Contacto",
+      "titleLine1": "Contacto para",
+      "titleLine2": "trabajo de sistemas",
+      "decreeLine1": "Por decreto real, presente su propuesta ante la corte.",
+      "decreeLine2": "Todo trabajo serio es bienvenido.",
+      "emailLabel": "Su correo",
+      "emailPlaceholder": "Ingrese su correo",
+      "phoneLabel": "Su teléfono",
+      "phonePlaceholder": "Ingrese su número",
+      "messageLabel": "Mensaje",
+      "messagePlaceholder": "Cuénteme sobre su proyecto...",
+      "budgetLabel": "Presupuesto aproximado",
+      "submit": "Enviar mensaje",
+      "sending": "Enviando...",
+      "success": "Mensaje enviado. Responderé lo antes posible.",
+      "error": "No se pudo enviar el mensaje. Escriba a contact@stuko.dev.",
+      "direct": "O escriba directamente a contact@stuko.dev",
+      "budgetOptions": [
+        "< $2,000",
+        "$2,000 – $5,000",
+        "$5,000 – $15,000",
+        "$15,000 – $40,000",
+        "> $40,000"
+      ]
+    },
+    "engagementHeading": "Contratación"
+  },
+  "cases": {
+    "heading": "Casos de estudio",
+    "problem": "Problema",
+    "constraint": "Restricción",
+    "architecture": "Arquitectura",
+    "discarded": "Opción descartada",
+    "result": "Resultado",
+    "back": "Volver a trabajos",
+    "items": [
+      {
+        "slug": "alice-agent",
+        "title": "Alice Agent",
+        "category": "Agente IA · CLI de código abierto",
+        "date": "2025 – Presente",
+        "metric": "Documentación y repositorio públicos",
+        "problem": "Asistente IA local que conserve el contexto entre sesiones sin enviarlo a un servicio alojado.",
+        "constraint": "Debe ejecutarse en la máquina del usuario, sin cuenta obligatoria en la nube.",
+        "architecture": [
+          {
+            "label": "CLI",
+            "detail": "frontend prompt_toolkit / TUI"
+          },
+          {
+            "label": "Núcleo",
+            "detail": "bucle síncrono y orquestación de herramientas"
+          },
+          {
+            "label": "Memoria",
+            "detail": "sesiones SQLite, memoria y skills"
+          },
+          {
+            "label": "Subagentes",
+            "detail": "contexto aislado y trabajo delegado"
+          }
+        ],
+        "discarded": "Un asistente solo alojado: descartado porque el contexto saldría de la máquina.",
+        "result": "Documentación y repositorio publicados; véanse los enlaces.",
+        "links": [
+          {
+            "label": "Documentación",
+            "href": "https://alice-agent.stuko.dev"
+          },
+          {
+            "label": "Repositorio",
+            "href": "https://github.com/Stuko0/alice-agent"
+          }
+        ]
+      },
+      {
+        "slug": "scarlet",
+        "title": "Sistema de monitoreo de incendios",
+        "category": "Sistemas distribuidos · Geoespacial",
+        "date": "2024 – Presente",
+        "metric": "Pipeline de telemetría orientado a eventos",
+        "problem": "Monitoreo de incendios en Bolivia a partir de telemetría satelital que llega en ráfagas.",
+        "constraint": "Sin conexión permanente con los sensores; el procesamiento debe tolerar huecos.",
+        "architecture": [
+          {
+            "label": "Ingesta",
+            "detail": "colectores gRPC"
+          },
+          {
+            "label": "Eventos",
+            "detail": "procesamiento de streams en Go"
+          },
+          {
+            "label": "Almacenamiento",
+            "detail": "PostGIS + OLAP"
+          },
+          {
+            "label": "Entrega",
+            "detail": "Kubernetes / GitOps"
+          }
+        ],
+        "discarded": "Consulta periódica fija: descartada porque ocultaba huecos de cobertura.",
+        "result": "Pipeline orientado a eventos desplegado en Kubernetes. Sin cifra pública.",
+        "links": []
+      },
+      {
+        "slug": "arquant-gpu",
+        "title": "Inferencia GPU para datos financieros",
+        "category": "Sistemas IA · Datos financieros",
+        "date": "2025 – Presente",
+        "metric": "Consultas financieras de subsegundo",
+        "problem": "Los analistas necesitaban respuestas de subsegundo sobre un histórico extenso.",
+        "constraint": "Inferencia en nodos RTX A6000 sin cambiar el flujo de trabajo del analista.",
+        "architecture": [
+          {
+            "label": "Inferencia",
+            "detail": "nodos GPU con lotes"
+          },
+          {
+            "label": "Servicio",
+            "detail": "API Go, contratos gRPC"
+          },
+          {
+            "label": "Analítica",
+            "detail": "StarRocks / Elasticsearch OLAP"
+          },
+          {
+            "label": "Entrega",
+            "detail": "despliegue en Kubernetes"
+          }
+        ],
+        "discarded": "Inferencia solo en CPU: descartada porque no alcanzaba la latencia objetivo.",
+        "result": "Consultas respondidas en menos de un segundo desde la capa OLAP. Sin cifra pública.",
+        "links": []
+      },
+      {
+        "slug": "clinic-management",
+        "title": "Sistema de gestión clínica",
+        "category": "Local-first · Flutter",
+        "date": "2023 – Presente",
+        "metric": "Copia local cifrada",
+        "problem": "El personal clínico necesitaba agenda y facturación con conectividad irregular.",
+        "constraint": "La copia autoritativa permanece en el dispositivo; sin servidor siempre activo.",
+        "architecture": [
+          {
+            "label": "Cliente",
+            "detail": "Flutter, arquitectura limpia"
+          },
+          {
+            "label": "Almacenamiento",
+            "detail": "SQLite / SQLCipher"
+          },
+          {
+            "label": "Dominio",
+            "detail": "gating por rol"
+          },
+          {
+            "label": "Sincronía",
+            "detail": "explícita, no implícita"
+          }
+        ],
+        "discarded": "API centrada en la nube: descartada porque la clínica no podía depender de una conexión.",
+        "result": "Módulos local-first en producción. El enlace al repositorio requiere autorización.",
+        "links": []
+      },
+      {
+        "slug": "stuko-dev",
+        "title": "Este sitio",
+        "category": "Sitio estático · SEO · i18n",
+        "date": "2026",
+        "metric": "Estático, bilingüe e indexable",
+        "problem": "Un sitio personal rápido e indexable en dos idiomas.",
+        "constraint": "Sin servidor para las páginas; solo un Worker para el boletín.",
+        "architecture": [
+          {
+            "label": "Build",
+            "detail": "salida estática de Astro"
+          },
+          {
+            "label": "i18n",
+            "detail": "rutas por idioma, canonical y hreflang"
+          },
+          {
+            "label": "Borde",
+            "detail": "Cloudflare Pages"
+          },
+          {
+            "label": "Formularios",
+            "detail": "Workers con Resend"
+          }
+        ],
+        "discarded": "SPA renderizada en el cliente: descartada porque los rastreadores verían una página vacía.",
+        "result": "18 URLs estáticas, sitemap con pares hreflang y auditoría reproducible.",
+        "links": [
+          {
+            "label": "Repositorio",
+            "href": "https://github.com/Stuko0/stuko-portfoglio"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": {
+    "heading": "Notas",
+    "description": "Notas técnicas breves sobre sistemas, inferencia y agentes locales.",
+    "back": "Volver a notas",
+    "read": "Leer nota",
+    "items": [
+      {
+        "slug": "inference-bottleneck",
+        "title": "Por qué el container de inferencia no era el cuello de botella",
+        "date": "2026-01-20",
+        "description": "Cómo la cola, y no la GPU, fijaba el piso de latencia.",
+        "body": [
+          "La primera hipótesis era que la GPU era el factor limitante. El container mostraba baja utilización mientras las solicitudes esperaban.",
+          "El trazado mostró la cola previa a la inferencia. El lotes cambiaban la forma de la cola, no el tiempo de GPU.",
+          "La corrección fue acotar la cola y medir la espera por separado del cómputo. La lección es estrecha: medir antes de añadir hardware."
+        ]
+      },
+      {
+        "slug": "local-memory-cli",
+        "title": "Memoria persistente en un CLI local: qué se guarda y qué no",
+        "date": "2026-02-14",
+        "description": "Un límite práctico para los datos de sesión en un agente local.",
+        "body": [
+          "Un agente local puede conservar memoria sin enviarla a ninguna parte. Eso no convierte cada fragmento de contexto en algo digno de guardarse.",
+          "El límite útil está entre los hechos duraderos y la salida transitoria de herramientas. Los hechos van al almacén de sesión; la salida extensa queda solo en la transcripción.",
+          "La regla mantiene pequeño el estado almacenado y permite explicar qué recuerda el agente."
+        ]
+      },
+      {
+        "slug": "node22-deploy",
+        "title": "Qué cambió al mover el flujo de despliegue a Node 22",
+        "date": "2026-03-10",
+        "description": "Nota sobre fijar la versión del build y de las acciones.",
+        "body": [
+          "El build depende de una versión de Node compatible con Astro. Dejar la acción en una versión flotante hacía que el build dependiera del calendario de lanzamientos.",
+          "Fijar el runtime y la herramienta de despliegue eliminó esa variable. El flujo cambia solo cuando alguien decide cambiarlo.",
+          "No es un cambio de rendimiento. Es un cambio de reproducibilidad."
+        ]
+      }
+    ]
   }
 }

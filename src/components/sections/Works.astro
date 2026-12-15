@@ -1,8 +1,9 @@
 ---
-import { works } from '../../data/content';
+import { works, uiStrings } from '../../data/content';
 import { Suit } from '../islands/HeartlessSVGs';
 
 const w = works();
+const u = uiStrings();
 
 const suits = ['spade', 'heart', 'diamond', 'club'] as const;
 type SuitType = (typeof suits)[number];
@@ -13,9 +14,9 @@ const ranks = ['A', 'K', 'Q', 'J', '10', '9', '8', '7'];
 <section class="section section-selected-works" id="works">
   <div class="tf-container">
     <div class="content-col">
-      <div class="text-body-2 dot-before subtitle">Featured Works</div>
+      <div class="text-body-2 dot-before subtitle">{u.worksTitle}</div>
       <h2 class="desc reveal" style="margin-bottom: 3rem;">
-        The Royal Deck — each project is a playing card in the kingdom
+        {u.worksDeck}
       </h2>
 
       <div class="works-cards-grid">
@@ -26,7 +27,7 @@ const ranks = ['A', 'K', 'Q', 'J', '10', '9', '8', '7'];
           const isExternal = work.href.startsWith('http');
           return (
             <a
-              href={work.href}
+              href={`/${u.locale}/work/${work.slug}/`}
               class={`royal-card reveal ${isRed ? 'suit-red' : 'suit-black'}`}
               target={isExternal ? '_blank' : undefined}
               rel={isExternal ? 'noopener noreferrer' : undefined}
@@ -48,6 +49,7 @@ const ranks = ['A', 'K', 'Q', 'J', '10', '9', '8', '7'];
                 <div class="card-category">{work.category}</div>
                 <h3 class="card-title">{work.title}</h3>
                 {work.blurb && <p class="card-blurb">{work.blurb}</p>}
+                <p class="card-metric">{work.metric}</p>
               </div>
             </a>
           );

@@ -28,11 +28,24 @@
     "subtitle": "AI Systems Engineer",
     "titleLine1": "Building Systems That Think",
     "titleLine2": "Fast at Scale",
-    "tags": ["Distributed Systems", "GPU Inference", "AI Agents", "Kubernetes"]
+    "tags": [
+      "Distributed Systems",
+      "GPU Inference",
+      "AI Agents",
+      "Kubernetes"
+    ]
   },
   "stats": [
-    { "label": "Years Building Systems", "value": 4, "suffix": "+" },
-    { "label": "Production Deployments", "value": 50, "suffix": "+" }
+    {
+      "label": "Years Building Systems",
+      "value": 4,
+      "suffix": "+"
+    },
+    {
+      "label": "Production Deployments",
+      "value": 50,
+      "suffix": "+"
+    }
   ],
   "experiences": {
     "heading": "Experiences",
@@ -59,12 +72,14 @@
     "heading": "Selected Works",
     "items": [
       {
-        "title": "Lydia Agent",
+        "title": "Alice Agent",
         "category": "AI Agent · Open Source CLI",
         "date": "2025 – Present",
         "href": "https://alice-agent.stuko.dev",
         "gradient": "linear-gradient(150deg, #FBF7EC 0%, #F2E8D3 55%, #E9DCC0 100%)",
-        "blurb": "Local-first AI teammate: persistent memory, skills, sandboxed subagents. Runs on your machine."
+        "blurb": "Local-first AI teammate: persistent memory, skills, sandboxed subagents. Runs on your machine.",
+        "slug": "alice-agent",
+        "metric": "Docs and repository public"
       },
       {
         "title": "!Scarlet",
@@ -72,7 +87,9 @@
         "date": "2024 – Present",
         "href": "#contact",
         "gradient": "linear-gradient(165deg, #FBF7EC 0%, #F6EEDD 50%, #EBDFC6 100%)",
-        "blurb": "Event-driven wildfire monitoring for Bolivia — satellite telemetry, Golang, gRPC, K8s, PostGIS."
+        "blurb": "Event-driven wildfire monitoring for Bolivia — satellite telemetry, Golang, gRPC, K8s, PostGIS.",
+        "slug": "scarlet",
+        "metric": "Event-driven telemetry pipeline"
       },
       {
         "title": "Arquant GPU Inference",
@@ -80,7 +97,9 @@
         "date": "2025 – Present",
         "href": "#contact",
         "gradient": "linear-gradient(140deg, #FAF4E6 0%, #F1E6CE 60%, #E7D9BB 100%)",
-        "blurb": "GPU inference across RTX A6000 nodes + StarRocks/ES OLAP for sub-second financial queries."
+        "blurb": "GPU inference across RTX A6000 nodes + StarRocks/ES OLAP for sub-second financial queries.",
+        "slug": "arquant-gpu",
+        "metric": "Sub-second financial queries"
       }
     ]
   },
@@ -129,19 +148,49 @@
   "techStack": {
     "heading": "Tech Stack",
     "items": [
-      { "name": "Golang", "desc": "Concurrent backends and distributed systems" },
-      { "name": "Python", "desc": "ML, data pipelines and AI tooling" },
-      { "name": "CUDA", "desc": "Parallel algorithms and GPU inference" },
-      { "name": "Kubernetes", "desc": "Orchestration, GitOps and ArgoCD" },
-      { "name": "TensorFlow", "desc": "Models and inference deployment" },
-      { "name": "StarRocks", "desc": "Sub-second OLAP analytics" },
-      { "name": "PostgreSQL", "desc": "Relational data and PostGIS" },
-      { "name": "Flutter", "desc": "Cross-platform mobile at scale" }
+      {
+        "name": "Golang",
+        "desc": "Concurrent backends and distributed systems"
+      },
+      {
+        "name": "Python",
+        "desc": "ML, data pipelines and AI tooling"
+      },
+      {
+        "name": "CUDA",
+        "desc": "Parallel algorithms and GPU inference"
+      },
+      {
+        "name": "Kubernetes",
+        "desc": "Orchestration, GitOps and ArgoCD"
+      },
+      {
+        "name": "TensorFlow",
+        "desc": "Models and inference deployment"
+      },
+      {
+        "name": "StarRocks",
+        "desc": "Sub-second OLAP analytics"
+      },
+      {
+        "name": "PostgreSQL",
+        "desc": "Relational data and PostGIS"
+      },
+      {
+        "name": "Flutter",
+        "desc": "Cross-platform mobile at scale"
+      }
     ]
   },
   "partners": {
     "heading": "Stack",
-    "items": ["ARQUANT", "MANGO", "K8S", "CUDA", "GITHUB"]
+    "items": [
+      "ARQUANT",
+      "MANGO",
+      "K8S",
+      "CUDA",
+      "GITHUB"
+    ]
   },
   "process": {
     "heading": "Process",
@@ -169,12 +218,28 @@
     ]
   },
   "awards": {
-    "heading": "Awards",
+    "heading": "Awards & Certifications",
     "items": [
-      { "number": "01", "title": "Unihackz 2024 — Hackathon", "date": "01/2024" },
-      { "number": "02", "title": "Unihackz 2023 — Hackathon", "date": "01/2023" },
-      { "number": "03", "title": "Cisco — Endpoint Security", "date": "04/2025" },
-      { "number": "04", "title": "Cisco — Networking Devices & Initial Configuration", "date": "11/2024" }
+      {
+        "number": "01",
+        "title": "Unihackz 2024 — Hackathon",
+        "date": "01/2024"
+      },
+      {
+        "number": "02",
+        "title": "Unihackz 2023 — Hackathon",
+        "date": "01/2023"
+      },
+      {
+        "number": "03",
+        "title": "Cisco — Endpoint Security",
+        "date": "04/2025"
+      },
+      {
+        "number": "04",
+        "title": "Cisco — Networking Devices & Initial Configuration",
+        "date": "11/2024"
+      }
     ]
   },
   "pricing": {
@@ -232,7 +297,7 @@
         "a": "Yes. Based in Cochabamba, Bolivia — remote-first with async-friendly communication and clear written architecture."
       },
       {
-        "q": "What is Lydia Agent?",
+        "q": "What is Alice Agent?",
         "a": "An open-source, local-first AI teammate CLI. Persistent memory, extensible skills, sandboxed subagents. Try it at alice-agent.stuko.dev."
       }
     ]
@@ -255,17 +320,299 @@
     "button": "Subscribe",
     "loading": "Subscribing...",
     "success": "Check your inbox, the welcome email is on its way.",
-    "error": "Could not subscribe. Write to contact@stuko.dev and I will add you."
+    "error": "Could not subscribe. Write to contact@stuko.dev and I will add you.",
+    "notesLink": "Read the notes"
   },
   "socials": [
-    { "label": "GitHub", "href": "https://github.com/Stuko0" },
-    { "label": "Alice Agent", "href": "https://alice-agent.stuko.dev" },
-    { "label": "Email", "href": "mailto:contact@stuko.dev" },
-    { "label": "Web", "href": "https://stuko.dev" }
+    {
+      "label": "GitHub",
+      "href": "https://github.com/Stuko0"
+    },
+    {
+      "label": "Alice Agent",
+      "href": "https://alice-agent.stuko.dev"
+    },
+    {
+      "label": "Email",
+      "href": "mailto:contact@stuko.dev"
+    },
+    {
+      "label": "Web",
+      "href": "https://stuko.dev"
+    }
   ],
   "education": {
     "degree": "Bachelor in Systems Engineering",
     "school": "Universidad Franz Tamayo",
     "period": "02/2022 – 08/2026"
+  },
+  "ui": {
+    "worksTitle": "Selected Works",
+    "worksDeck": "The Royal Deck — each project is a playing card in the kingdom",
+    "partnersLine": "Shipping production systems for finance, mobile products, and open-source AI tooling",
+    "servicesHeading": "What I Build",
+    "awardsHeading": "Awards & Certifications",
+    "faqsHeading": "Engagement",
+    "available": "Available",
+    "remoteWorldwide": "Remote Worldwide",
+    "contactMe": "Contact me",
+    "getStarted": "Get Started",
+    "customQuote": "Custom Quote",
+    "otherQuestions": "Do you have any other questions?",
+    "askDirectly": "Ask me directly",
+    "bookACall": "Book A Call",
+    "bookCallAria": "Book a call — navigate to contact section",
+    "rootRedirect": "Redirecting to the English site.",
+    "ogImageAlt": "Alexander Villanueva Porcel — AI Systems Engineer portfolio",
+    "budgetOptions": [
+      "< $2,000",
+      "$2,000 – $5,000",
+      "$5,000 – $15,000",
+      "$15,000 – $40,000",
+      "> $40,000"
+    ],
+    "contact": {
+      "heading": "Contact",
+      "titleLine1": "Contact For",
+      "titleLine2": "Systems Work",
+      "decreeLine1": "By Royal Decree — present your proposal to the court.",
+      "decreeLine2": "All serious engagements are welcome.",
+      "emailLabel": "Your Email",
+      "emailPlaceholder": "Enter the Email",
+      "phoneLabel": "Your Phone",
+      "phonePlaceholder": "Enter your phone number",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell me about your project...",
+      "budgetLabel": "Approximate Budget",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent. I will answer as soon as I can.",
+      "error": "Could not send the message. Write to contact@stuko.dev.",
+      "direct": "Or write directly to contact@stuko.dev",
+      "budgetOptions": [
+        "< $2,000",
+        "$2,000 – $5,000",
+        "$5,000 – $15,000",
+        "$15,000 – $40,000",
+        "> $40,000"
+      ]
+    },
+    "engagementHeading": "Engagement"
+  },
+  "cases": {
+    "heading": "Case studies",
+    "problem": "Problem",
+    "constraint": "Constraint",
+    "architecture": "Architecture",
+    "discarded": "Discarded option",
+    "result": "Result",
+    "back": "Back to works",
+    "items": [
+      {
+        "slug": "alice-agent",
+        "title": "Alice Agent",
+        "category": "AI Agent · Open Source CLI",
+        "date": "2025 – Present",
+        "metric": "Docs and repository public",
+        "problem": "Local AI aid that keeps context across sessions without sending it to a hosted service.",
+        "constraint": "Must run on the user's machine, with no mandatory cloud account.",
+        "architecture": [
+          {
+            "label": "CLI",
+            "detail": "prompt_toolkit / TUI frontend"
+          },
+          {
+            "label": "Agent core",
+            "detail": "synchronous loop, tool orchestration"
+          },
+          {
+            "label": "Memory",
+            "detail": "SQLite sessions, memory + skills"
+          },
+          {
+            "label": "Subagents",
+            "detail": "isolated context, delegated work"
+          }
+        ],
+        "discarded": "A hosted-only assistant: rejected because context would leave the machine.",
+        "result": "Documentation and repository published; see links below.",
+        "links": [
+          {
+            "label": "Documentation",
+            "href": "https://alice-agent.stuko.dev"
+          },
+          {
+            "label": "Repository",
+            "href": "https://github.com/Stuko0/alice-agent"
+          }
+        ]
+      },
+      {
+        "slug": "scarlet",
+        "title": "Wildfire monitoring system",
+        "category": "Distributed Systems · Geospatial",
+        "date": "2024 – Present",
+        "metric": "Event-driven telemetry pipeline",
+        "problem": "Wildfire monitoring for Bolivia from satellite telemetry arriving in bursts.",
+        "constraint": "No permanent connection to the field sensors; processing must tolerate gaps.",
+        "architecture": [
+          {
+            "label": "Ingest",
+            "detail": "gRPC collectors"
+          },
+          {
+            "label": "Events",
+            "detail": "stream processing in Go"
+          },
+          {
+            "label": "Storage",
+            "detail": "PostGIS + OLAP"
+          },
+          {
+            "label": "Delivery",
+            "detail": "Kubernetes / GitOps"
+          }
+        ],
+        "discarded": "Polling on a fixed schedule: rejected because it hid gaps in coverage.",
+        "result": "Event-driven pipeline deployed on Kubernetes. No public performance figure.",
+        "links": []
+      },
+      {
+        "slug": "arquant-gpu",
+        "title": "GPU inference for financial data",
+        "category": "AI Systems · Financial Data",
+        "date": "2025 – Present",
+        "metric": "Sub-second financial queries",
+        "problem": "Financial analysts needed sub-second answers over large history.",
+        "constraint": "Inference on RTX A6000 nodes, with no change to the analyst workflow.",
+        "architecture": [
+          {
+            "label": "Inference",
+            "detail": "GPU nodes, batched requests"
+          },
+          {
+            "label": "Serving",
+            "detail": "Go API, gRPC contracts"
+          },
+          {
+            "label": "Analytics",
+            "detail": "StarRocks / Elasticsearch OLAP"
+          },
+          {
+            "label": "Delivery",
+            "detail": "Kubernetes deployment"
+          }
+        ],
+        "discarded": "CPU-only inference: rejected because it missed the latency target.",
+        "result": "Queries answered in under one second from the OLAP layer. No public figure.",
+        "links": []
+      },
+      {
+        "slug": "clinic-management",
+        "title": "Clinic management system",
+        "category": "Local-first · Flutter",
+        "date": "2023 – Present",
+        "metric": "Local-first with encrypted storage",
+        "problem": "Clinic staff needed scheduling and billing with unreliable connectivity.",
+        "constraint": "The authoritative copy stays on the device; no always-on server.",
+        "architecture": [
+          {
+            "label": "Client",
+            "detail": "Flutter, clean architecture"
+          },
+          {
+            "label": "Storage",
+            "detail": "SQLite / SQLCipher"
+          },
+          {
+            "label": "Domain",
+            "detail": "role-based gating"
+          },
+          {
+            "label": "Sync",
+            "detail": "explicit, not implicit"
+          }
+        ],
+        "discarded": "A cloud-first API: rejected because the clinic could not depend on a connection.",
+        "result": "Local-first modules in production. Repository link requires owner approval.",
+        "links": []
+      },
+      {
+        "slug": "stuko-dev",
+        "title": "This site",
+        "category": "Static site · SEO · i18n",
+        "date": "2026",
+        "metric": "Static, bilingual, indexed",
+        "problem": "A personal site that should load fast and be indexable in two languages.",
+        "constraint": "No runtime server for the pages; only a newsletter Worker.",
+        "architecture": [
+          {
+            "label": "Build",
+            "detail": "Astro static output"
+          },
+          {
+            "label": "i18n",
+            "detail": "locale routes, canonical, hreflang"
+          },
+          {
+            "label": "Edge",
+            "detail": "Cloudflare Pages"
+          },
+          {
+            "label": "Forms",
+            "detail": "Resend Workers"
+          }
+        ],
+        "discarded": "A client-rendered SPA: rejected because crawlers would see an empty shell.",
+        "result": "18 static URLs, sitemap with hreflang pairs, reproducible audit script.",
+        "links": [
+          {
+            "label": "Repository",
+            "href": "https://github.com/Stuko0/stuko-portfoglio"
+          }
+        ]
+      }
+    ]
+  },
+  "notes": {
+    "heading": "Notes",
+    "description": "Short technical notes on systems, inference and local agents.",
+    "back": "Back to notes",
+    "read": "Read note",
+    "items": [
+      {
+        "slug": "inference-bottleneck",
+        "title": "Why the inference container was not the bottleneck",
+        "date": "2026-01-20",
+        "description": "A short account of how queueing, not GPU compute, set the latency floor.",
+        "body": [
+          "The first assumption was that the GPU was the limiting factor. The serving container showed low utilisation while requests waited.",
+          "Tracing the request path showed the queue ahead of inference. Batching changed the shape of the queue, not the GPU time.",
+          "The fix was to bound the queue and measure waiting time separately from compute time. The lesson is narrow: measure before adding hardware."
+        ]
+      },
+      {
+        "slug": "local-memory-cli",
+        "title": "Persistent memory in a local CLI: what is stored and what is not",
+        "date": "2026-02-14",
+        "description": "A practical boundary for session data in an agent that runs on the user's machine.",
+        "body": [
+          "A local agent can keep memory without sending it anywhere. That does not make every piece of context worth keeping.",
+          "The useful boundary is between durable facts and transient tool output. Facts belong in the session store; large tool output belongs in the transcript only.",
+          "The rule keeps the stored state small and makes it possible to explain what the agent remembers."
+        ]
+      },
+      {
+        "slug": "node22-deploy",
+        "title": "What changed when the deploy workflow moved to Node 22",
+        "date": "2026-03-10",
+        "description": "A small migration note about pinning build tooling and actions.",
+        "body": [
+          "The site build depends on a Node version with specific Astro support. Leaving the action on a floating version made builds depend on release timing.",
+          "Pinning the runtime and the deploy tool removed that variable. The workflow now changes only when someone chooses to change it.",
+          "This is not a performance change. It is a reproducibility change."
+        ]
+      }
+    ]
   }
 }

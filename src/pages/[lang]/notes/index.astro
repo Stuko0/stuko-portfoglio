@@ -1,0 +1,42 @@
+---
+import { setLocale, type Locale } from '../../../data/content';
+import Layout from '../../../layouts/Layout.astro';
+import { notesIndex } from '../../../data/content';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'en' } }, { params: { lang: 'es' } }];
+}
+const { lang } = Astro.params as { lang: string };
+const locale: Locale = lang === 'es' ? 'es' : 'en';
+setLocale(locale);
+const n = notesIndex();
+---
+
+<Layout locale={locale} title={`${n.heading} — Alexander Villanueva Porcel`} description={n.description}>
+  <section class="tf-container notes-index" style="padding-top: 12rem; padding-bottom: 8rem;">
+    <div class="content-col">
+      <h1 class="text-display-1">{n.heading}</h1>
+      <p class="notes-desc">{n.description}</p>
+      <ul class="notes-list">
+        {n.items.map((item: any) => (
+          <li>
+            <a href={`/${locale}/notes/${item.slug}/`}>
+              <span class="notes-date text-body-2">{item.date}</span>
+              <span class="notes-title">{item.title}</span>
+              <span class="notes-read">{n.read} ↗</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+  <style>
+    .notes-index { max-width: 82rem; margin: 0 auto; }
+    .notes-desc { font-size: 2rem; color: var(--ink-soft); margin: 2rem 0 4rem; }
+    .notes-list a { display: grid; grid-template-columns: 12rem 1fr auto; gap: 2rem; align-items: baseline; padding: 2rem 0; border-top: 1px solid var(--border-soft); min-height: 6rem; }
+    .notes-date { color: var(--ink-faint); }
+    .notes-title { font-family: var(--font-display); font-size: 2.4rem; }
+    .notes-read { color: var(--crimson-blood); }
+    @media (max-width: 640px) { .notes-list a { grid-template-columns: 1fr; gap: 0.4rem; } }
+  </style>
+</Layout>

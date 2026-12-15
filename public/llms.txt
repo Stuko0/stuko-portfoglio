@@ -8,7 +8,7 @@
 ## Portfolio
 
 - [Portfolio (English)](https://stuko.dev/en/): Main site. Experience, featured
-  projects (Lydia Agent, !Scarlet, Arquant GPU Inference), services, engagement
+  projects (Alice Agent, !Scarlet, Arquant GPU Inference), services, engagement
   pricing, FAQs and contact form.
 - [Portfolio (Español)](https://stuko.dev/es/): Sitio principal en español.
 

@@ -1,0 +1,42 @@
+---
+import { setLocale, type Locale } from '../../../data/content';
+import Layout from '../../../layouts/Layout.astro';
+import { notesIndex, uiStrings } from '../../../data/content';
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: 'en', slug: 'inference-bottleneck' } },
+    { params: { lang: 'en', slug: 'local-memory-cli' } },
+    { params: { lang: 'en', slug: 'node22-deploy' } },
+    { params: { lang: 'es', slug: 'inference-bottleneck' } },
+    { params: { lang: 'es', slug: 'local-memory-cli' } },
+    { params: { lang: 'es', slug: 'node22-deploy' } },
+  ];
+}
+
+const { lang, slug } = Astro.params as { lang: string; slug: string };
+const locale: Locale = lang === 'es' ? 'es' : 'en';
+setLocale(locale);
+const n = notesIndex();
+const ui = uiStrings();
+const note = n.items.find((x: any) => x.slug === slug);
+if (!note) return Astro.redirect(`/${locale}/notes/`);
+const title = `${note.title} — ${n.heading}`;
+---
+
+<Layout locale={locale} title={title} description={note.description}>
+  <article class="tf-container note-page">
+    <a class="note-back text-body-2" href={`/${locale}/notes/`}>← {n.back}</a>
+    <p class="note-date text-body-2">{note.date}</p>
+    <h1 class="text-display-1">{note.title}</h1>
+    <p class="note-desc">{note.description}</p>
+    {note.body.map((paragraph: string) => <p class="note-body">{paragraph}</p>)}
+  </article>
+  <style>
+    .note-page { max-width: 72rem; margin: 0 auto; padding-top: 12rem; padding-bottom: 8rem; }
+    .note-back { display: inline-block; margin-bottom: 3rem; color: var(--crimson-blood); }
+    .note-date { color: var(--ink-faint); }
+    .note-desc { font-size: 2.1rem; color: var(--ink-soft); margin: 2rem 0 4rem; }
+    .note-body { font-size: 1.9rem; line-height: 1.7; color: var(--ink); margin-bottom: 2rem; }
+  </style>
+</Layout>

@@ -11,16 +11,17 @@ interface PricingPlan {
 
 interface Props {
   data: PricingPlan[];
+  ui: { engagement: string; getStarted: string; customQuote: string; contactHref: string };
 }
 
-export default function PricingTabs({ data }: Props) {
+export default function PricingTabs({ data, ui }: Props) {
   const [active, setActive] = useState(0);
   const plan = data[active];
 
   return (
     <>
       <div class="heading">
-        <h2 class="text-display-2 fw-medium title">Engagement</h2>
+        <h2 class="text-display-2 fw-medium title">{ui.engagement}</h2>
         <div class="menu-tab style-1" role="tablist">
           {data.map((p, i) => (
             <button
@@ -55,16 +56,16 @@ export default function PricingTabs({ data }: Props) {
             ))}
           </div>
           <div class="bot-btn">
-            <a href="#contact">
-              Get Started
+            <a href={ui.contactHref}>
+              {ui.getStarted}
               <span aria-hidden="true">↗</span>
             </a>
           </div>
         </div>
       </div>
 
-      <a href="#contact" class="custom-quote fw-medium h3">
-        Custom Quote
+      <a href={ui.contactHref} class="custom-quote fw-medium h3">
+        {ui.customQuote}
         <span aria-hidden="true">↗</span>
       </a>
     </>

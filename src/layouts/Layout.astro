@@ -40,6 +40,10 @@ const ldGraph = {
         addressLocality: 'Cochabamba',
         addressCountry: 'BO',
       },
+      alumniOf: {
+        '@type': 'CollegeOrUniversity',
+        name: 'Universidad Franz Tamayo',
+      },
       sameAs: ['https://github.com/Stuko0', 'https://alice-agent.stuko.dev'],
       knowsAbout: [
         'Golang', 'Python', 'CUDA', 'Kubernetes', 'GPU Inference',
@@ -73,6 +77,11 @@ const ldGraph = {
     <meta name="description" content={description} />
     <meta name="generator" content={Astro.generator} />
     <meta name="theme-color" content="#F4EDDC" />
+    <!-- Edge headers fallback for static hosting. Cloudflare zone rules remain
+         the authoritative source once approved by the owner. -->
+    <meta http-equiv="Strict-Transport-Security" content="max-age=31536000; includeSubDomains" />
+    <meta http-equiv="X-Frame-Options" content="DENY" />
+    <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=()" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
@@ -93,7 +102,7 @@ const ldGraph = {
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Alexander Villanueva Porcel — AI Systems Engineer portfolio" />
+    <meta property="og:image:alt" content={locale === 'es' ? 'Portafolio de Alexander Villanueva Porcel, ingeniero de sistemas IA' : 'Alexander Villanueva Porcel — AI Systems Engineer portfolio'} />
     <meta property="og:locale" content={locale === 'es' ? 'es_BO' : 'en_US'} />
     <meta property="og:locale:alternate" content={locale === 'es' ? 'en_US' : 'es_BO'} />
     <meta property="og:site_name" content="Stuko · Alexander Villanueva Porcel" />
@@ -103,7 +112,7 @@ const ldGraph = {
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={ogImage} />
-    <meta name="twitter:image:alt" content="Alexander Villanueva Porcel — AI Systems Engineer portfolio" />
+    <meta name="twitter:image:alt" content={locale === 'es' ? 'Portafolio de Alexander Villanueva Porcel, ingeniero de sistemas IA' : 'Alexander Villanueva Porcel — AI Systems Engineer portfolio'} />
 
     <title>{title}</title>
 

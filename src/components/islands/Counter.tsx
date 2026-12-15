@@ -7,7 +7,10 @@ interface Props {
 }
 
 export default function Counter({ value, suffix = '', duration = 1800 }: Props) {
-  const [count, setCount] = useState(0);
+  // The final value is rendered on the server and survives hydration. Search
+  // engines and no-JS visitors read the real figure, never the animation's 0.
+  const [animated, setAnimated] = useState(value);
+  const [running, setRunning] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
   const started = useRef(false);
 
@@ -15,16 +18,21 @@ export default function Counter({ value, suffix = '', duration = 1800 }: Props) 
     const el = ref.current;
     if (!el) return;
 
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduced) return;
+
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting && !started.current) {
           started.current = true;
+          setRunning(true);
           const start = performance.now();
           const animate = (now: number) => {
             const progress = Math.min((now - start) / duration, 1);
             const eased = 1 - Math.pow(1 - progress, 3);
-            setCount(Math.round(value * eased));
+            setAnimated(Math.round(value * eased));
             if (progress < 1) requestAnimationFrame(animate);
+            else setRunning(false);
           };
           requestAnimationFrame(animate);
         }
@@ -38,7 +46,10 @@ export default function Counter({ value, suffix = '', duration = 1800 }: Props) 
 
   return (
     <div class="counter-row" ref={ref}>
-      <span class="counter-value">{count}</span>
+      <span class="counter-value counter-final">{value}</span>
+      <span class="counter-animated" aria-hidden="true" hidden={!running}>
+        {animated}
+      </span>
       {suffix && <span class="counter-suffix">{suffix}</span>}
     </div>
   );

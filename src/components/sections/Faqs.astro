@@ -1,14 +1,15 @@
 ---
 import FaqAccordion from '../islands/FaqAccordion';
-import { faqs } from '../../data/content';
+import { faqs, uiStrings } from '../../data/content';
 const fq = faqs();
+const u = uiStrings();
 ---
 
 <section class="section section-faqs" id="faqs">
   <div class="tf-container">
     <div class="content-col">
-      <h2 class="visually-hidden">FAQs</h2>
-      <FaqAccordion client:visible data={fq} />
+      <h2 class="visually-hidden">{u.faqsHeading === 'FAQs' ? 'Frequently asked questions' : 'Preguntas frecuentes'}</h2>
+      <FaqAccordion client:visible data={fq} ui={{ otherQuestions: u.otherQuestions, askDirectly: u.askDirectly, contactHref: `/${u.locale}/#contact` }} />
     </div>
   </div>
 </section>

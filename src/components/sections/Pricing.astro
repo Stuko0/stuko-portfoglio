@@ -1,8 +1,9 @@
 ---
 import PricingTabs from '../islands/PricingTabs';
-import { pricingPlans } from '../../data/content';
+import { pricingPlans, uiStrings } from '../../data/content';
 import { Crown } from '../islands/HeartlessSVGs';
 const pp = pricingPlans();
+const u = uiStrings();
 ---
 
 <section class="section section-pricing" id="pricing">
@@ -10,7 +11,7 @@ const pp = pricingPlans();
     <div class="content-col">
       <div class="royal-decree">
         <Crown className="decree-crown" size={48} />
-        <PricingTabs client:visible data={pp} />
+        <PricingTabs client:visible data={pp} ui={{ getStarted: u.getStarted, customQuote: u.customQuote, contactHref: `/${u.locale}/#contact`, engagement: u.engagementHeading }} />
       </div>
     </div>
   </div>

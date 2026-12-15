@@ -7,9 +7,10 @@ interface FaqItem {
 
 interface Props {
   data: FaqItem[];
+  ui: { otherQuestions: string; askDirectly: string; contactHref: string; };
 }
 
-export default function FaqAccordion({ data }: Props) {
+export default function FaqAccordion({ data, ui }: Props) {
   const [open, setOpen] = useState(0);
 
   return (
@@ -37,9 +38,9 @@ export default function FaqAccordion({ data }: Props) {
         })}
       </div>
       <div class="ask-me">
-        <div class="text-body-2 fw-medium text">Do you have any other questions?</div>
-        <a href="#contact" class="text-body-2 fw-medium link">
-          Ask me directly
+        <div class="text-body-2 fw-medium text">{ui.otherQuestions}</div>
+        <a href={ui.contactHref} class="text-body-2 fw-medium link">
+          {ui.askDirectly}
         </a>
       </div>
     </>

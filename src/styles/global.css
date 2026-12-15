@@ -164,6 +164,19 @@ button {
   cursor: pointer;
 }
 
+/* WCAG 2.5.8: every interactive target keeps a 24px minimum. */
+a,
+button,
+input:not([type="hidden"]),
+select,
+textarea {
+  min-height: 26px;
+}
+
+input[type="hidden"] {
+  min-height: 0;
+}
+
 /* Typography */
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
@@ -391,12 +404,34 @@ h6, .h6 {
   margin-bottom: 2rem;
 }
 
+.notes-link,
+.form-contact-direct {
+  display: inline-flex;
+  align-items: center;
+  min-height: 26px;
+  padding: 0.4rem 0;
+  color: var(--crimson-blood);
+}
+
+.form-contact-msg { min-height: 26px; font-size: 1.4rem; margin: 0.8rem 0; }
+.form-contact-msg.ok { color: #2f6b3a; }
+.form-contact-msg.err { color: var(--crimson-blood); }
+
+.royal-card .card-metric {
+  margin-top: 0.6rem;
+  font-family: var(--font-ui);
+  font-size: 1.1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--crimson-blood);
+}
+
 /* ═══════ PLAYING CARD LAYOUT ═══════ */
 .works-cards-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(32rem, 1fr));
-  gap: 3rem;
-  padding: 2rem 0;
+  gap: 2.4rem;
+  padding: 1.2rem 0;
 }
 
 .royal-card {
@@ -455,7 +490,7 @@ h6, .h6 {
   left: 50%;
   transform: translate(-50%, -58%);
   z-index: 1;
-  width: 13rem;
+  width: 8rem;
   height: auto;
   opacity: 0.08;
   pointer-events: none;
@@ -764,7 +799,9 @@ h6, .h6 {
   border-top: 1px solid rgba(244, 237, 220, 0.2);
 }
 
-.right-nav a:hover .tooltip {
+.right-nav a:hover .tooltip,
+.right-nav a:focus-visible .tooltip,
+.right-nav:focus-within .tooltip {
   opacity: 1;
   visibility: visible;
 }
@@ -931,6 +968,18 @@ h6, .h6 {
   align-items: baseline;
   justify-content: flex-end;
   gap: 0.2rem;
+  position: relative;
+}
+
+.counter-animated {
+  position: absolute;
+  right: 100%;
+  top: 0;
+  font-family: var(--font-display);
+  font-size: clamp(4rem, 6vw, 7.2rem);
+  line-height: 1;
+  color: var(--ink);
+  font-weight: 700;
 }
 
 .counter-value {

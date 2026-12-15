@@ -1,13 +1,14 @@
 ---
-import { partners } from '../../data/content';
+import { partners, uiStrings } from '../../data/content';
 const p = partners();
+const u = uiStrings();
 ---
 
 <section class="section section-partners" id="partners">
   <div class="tf-container">
     <div class="content-col">
       <h2 class="desc reveal">
-        Shipping production systems for finance, mobile products, and open-source AI tooling
+        {u.partnersLine}
       </h2>
       <div class="partners-grid">
         {p.map((pname: string) => (

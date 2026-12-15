@@ -19,6 +19,10 @@ export function site() {
   return s;
 }
 
+export function uiStrings() {
+  return { locale: currentLocale, ...(tr('ui') as any) };
+}
+
 export function headings() {
   return tr('headings') as any || {};
 }
@@ -59,6 +63,9 @@ export function pricingPlans() { return tr('pricing.plans'); }
 export function faqs() { return tr('faqs.items'); }
 export function newsSection() { return tr('news') as any; }
 export function socials() { return tr('socials'); }
-export function budgetOptions(): string[] {
-  return ['< $2,000', '$2,000 – $5,000', '$5,000 – $15,000', '$15,000 – $40,000', '> $40,000'];
-}
+export function budgetOptions(): string[] { return tr('ui.budgetOptions'); }
+
+export function contactStrings() { return tr('ui.contact') as any; }
+export function caseStudies() { return tr('cases.items') as any[]; }
+export function caseStrings() { return tr('cases') as any; }
+export function notesIndex() { return tr('notes') as any; }

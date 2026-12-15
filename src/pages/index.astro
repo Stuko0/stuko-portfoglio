@@ -19,7 +19,8 @@ const description =
     <meta name="description" content={description} />
     <!-- Crawlable country/index page. Canonical points to the default locale;
          noindex here used to hide the domain root from Search Console. -->
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <!-- The root is a language portal, not an indexable page. -->
+    <meta name="robots" content="noindex, follow" />
     <link rel="canonical" href={canonical} />
     <link rel="alternate" hreflang="en" href="https://stuko.dev/en/" />
     <link rel="alternate" hreflang="es" href="https://stuko.dev/es/" />
